@@ -1,0 +1,20 @@
+{
+  "name": "pyonenote",
+  "package": "pyOneNote",
+  "version": "1.0.0",
+  "title": "مكتبة pyonenote — مكتبة pyOneNote للغة APL للغة APL",
+  "description": "مكتبة pyOneNote للغة APL. كلمات عربية للغة APL تلف حزمة pyOneNote.",
+  "entry": "pyonenote_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyOneNote"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyonenote"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyonenote"
+}
