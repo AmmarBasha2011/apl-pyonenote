@@ -3,7 +3,7 @@
  "package": "pyOneNote",
  "version": "1.0.0",
  "title": "مكتبة pyonenote للغة APL",
- "description": "مكتبة pyOneNote للغة APL. كلمات عربية للغة APL تلف حزمة pyOneNote.",
+ "description": "قراءة ملفات OneNote بأسماء عربية: البنية والرؤوس والمكوّنات.",
  "entry": "pyonenote_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
